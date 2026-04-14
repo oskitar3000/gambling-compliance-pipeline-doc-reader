@@ -1,4 +1,4 @@
-# Gambling Compliance Pipeline
+# Gambling Compliance Pipeline Doc Reader
 
 An AI-powered tool that extracts structured data from gambling industry compliance documents using OCR and the Claude API.
 
