@@ -1,0 +1,48 @@
+============================================================
+           KNOW YOUR CUSTOMER (KYC) VERIFICATION FORM
+                   *** FICTIONAL DATA FOR TESTING ***
+                  Do not use for any real purpose.
+============================================================
+
+SECTION 1 — PERSONAL DETAILS
+-----------------------------
+Full Legal Name:    Jonathan Michael Hargreaves
+Date of Birth:      14 March 1982
+Nationality:        British
+Place of Birth:     Manchester, United Kingdom
+
+SECTION 2 — IDENTITY DOCUMENT
+------------------------------
+Document Type:      Passport
+Document Number:    GH7841203
+Issuing Authority:  His Majesty's Passport Office, United Kingdom
+Issue Date:         02 September 2019
+Expiry Date:        01 September 2029
+
+SECTION 3 — RESIDENTIAL ADDRESS
+---------------------------------
+Current Address:    47 Elmwood Gardens
+                    Bristol
+                    BS8 4TN
+                    United Kingdom
+
+Date at Address:    Since January 2018
+
+SECTION 4 — CONTACT DETAILS
+-----------------------------
+Email:              j.hargreaves@example.invalid
+Phone:              +44 7700 900412
+
+SECTION 5 — DECLARATION
+------------------------
+I confirm that the information provided above is true and accurate to the best
+of my knowledge.
+
+Signature: ___________________   Date: 10/04/2026
+
+------------------------------------------------------------
+FOR OFFICE USE ONLY
+Verified by: Compliance Officer                      ID: CO-0042
+Verification date: 11/04/2026
+Risk rating assigned: Low
+============================================================

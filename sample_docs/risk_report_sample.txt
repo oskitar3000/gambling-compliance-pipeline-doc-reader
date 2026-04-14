@@ -1,0 +1,54 @@
+============================================================
+           PLAYER RISK ASSESSMENT REPORT
+              *** FICTIONAL DATA FOR TESTING ***
+             Do not use for any real purpose.
+============================================================
+
+Report Reference:    RAR-2026-00847
+Generated:           12 April 2026
+Prepared by:         Automated Risk Engine v4.1 + Compliance Review
+Status:              FINAL
+
+------------------------------------------------------------
+PLAYER PROFILE
+------------------------------------------------------------
+Player ID:           PLR-00291847
+Username:            lucky_streak_99 [anonymised for report]
+Account Created:     03 February 2024
+Jurisdiction:        United Kingdom (UKGC licensed)
+
+------------------------------------------------------------
+RISK SUMMARY
+------------------------------------------------------------
+Overall Risk Level:  HIGH
+
+Risk Score:          78 / 100
+
+------------------------------------------------------------
+RISK FLAGS IDENTIFIED
+------------------------------------------------------------
+ 1. Unusual deposit velocity — 14 deposits totalling £9,200 in 72 hours
+ 2. Deposits from three different payment methods within 30 days
+ 3. Self-exclusion history — voluntary exclusion lifted 4 months ago
+ 4. Significant session duration increase — avg 6.2 hrs/day vs 1.1 hrs/day baseline
+ 5. Chat support contact referencing "needing to recover losses"
+
+------------------------------------------------------------
+BEHAVIOURAL ANALYSIS
+------------------------------------------------------------
+The player has exhibited escalating bet sizes over the past 30 days,
+moving from average stakes of £5 to £85 per spin. Net losses for the
+period stand at -£7,340. Withdrawal requests have been cancelled on
+three occasions after new deposits were made.
+
+------------------------------------------------------------
+RECOMMENDED ACTION
+------------------------------------------------------------
+Initiate Enhanced Customer Due Diligence (ECDD) review.
+Conduct responsible gambling interaction and affordability check.
+Place account on manual review pending outcome.
+Consider temporary spend limit of £500/month until review complete.
+
+------------------------------------------------------------
+NEXT REVIEW DATE: 26 April 2026
+============================================================

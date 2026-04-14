@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+anthropic
+pymupdf
+pytesseract
+pillow
+openpyxl
+python-multipart

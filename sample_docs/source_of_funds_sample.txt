@@ -1,0 +1,68 @@
+============================================================
+          SOURCE OF FUNDS DECLARATION FORM
+              *** FICTIONAL DATA FOR TESTING ***
+             Do not use for any real purpose.
+============================================================
+
+Date:               09 April 2026
+Player ID:          PLR-00441922
+
+------------------------------------------------------------
+SECTION A — PERSONAL DETAILS
+------------------------------------------------------------
+Full Name:          Sarah Louise Pemberton
+Date of Birth:      22 July 1979
+Nationality:        Irish
+
+------------------------------------------------------------
+SECTION B — EMPLOYMENT STATUS
+------------------------------------------------------------
+Current Employment:  Full-time employed
+
+Employer Name:       Meridian Analytics Ltd
+Employer Address:    Unit 5, Greenfield Business Park
+                     Dublin 4, D04 X2W9
+                     Ireland
+Job Title:           Senior Data Consultant
+Length of Service:   7 years
+
+------------------------------------------------------------
+SECTION C — INCOME DETAILS
+------------------------------------------------------------
+Primary Income Type: Employment (salary)
+Annual Gross Salary: €92,000
+Net Monthly Income:  €5,850 (approx., after tax and pension)
+
+Secondary Income:    Investment dividends
+Secondary Amount:    €8,400 per year (from managed stock portfolio)
+
+Total Annual Income: €100,400 (approx.)
+
+------------------------------------------------------------
+SECTION D — BANKING DETAILS
+------------------------------------------------------------
+Primary Bank:        Bank of Ireland
+Account Type:        Current Account
+
+------------------------------------------------------------
+SECTION E — FUNDS USED FOR GAMBLING
+------------------------------------------------------------
+Estimated monthly gambling budget: €300
+Source of gambling funds:          Net monthly salary
+
+------------------------------------------------------------
+SECTION F — SUPPORTING DOCUMENTS SUBMITTED
+------------------------------------------------------------
+ ✓ Last 3 months' payslips
+ ✓ P60 / End-of-Year Tax Certificate
+ ✓ Latest bank statement (3 months)
+
+------------------------------------------------------------
+DECLARATION
+------------------------------------------------------------
+I confirm that the information above is accurate and that the
+funds used for gambling activities originate from legitimate
+sources as described.
+
+Signature: ___________________   Date: 09/04/2026
+============================================================
